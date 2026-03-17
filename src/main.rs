@@ -1,5 +1,13 @@
+struct Rectangle {
+    width: i32,
+    height: i32
+}
+
 fn main () {
-    let rect = (20, 10);
+    let rect = Rectangle {
+        height: 10,
+        width: 30
+    };
 
     println!(
         "The area of the rectangle is {} square pixels.",
@@ -7,6 +15,6 @@ fn main () {
     );
 }
 
-fn area(dimensions: (i32, i32)) -> i32 {
-    dimensions.0 * dimensions.1
+fn area(rect: Rectangle) -> i32 {
+    rect.height * rect.width
 }
